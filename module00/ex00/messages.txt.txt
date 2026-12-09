@@ -1,0 +1,52 @@
+Message 1: Writing an Email
+
+Tool Used: ChatGPT
+
+Original Prompt:  
+"Write me an email for my boss."
+
+Improved Prompt:  
+I am a project manager at Lumio. Our head office is moving from Light City to Magrathea in five weeks. I would like to ask my manager, Marek, about the moving date, staff preparations, moving costs, and employee support. Please write a short, professional, and friendly email with a suitable subject.
+
+Result:  
+ChatGPT created a professional email asking for the necessary information about the office relocation.
+
+What Made the Difference?  
+Providing background information, the recipient's name, and specific questions helped generate a more accurate and relevant email.
+
+---
+
+Message 2: Dinner Ideas
+
+Tool Used: ChatGPT
+
+Original Prompt:  
+"Dinner idea."
+
+Improved Prompt:  
+I live with my partner and two children aged 9 and 6. We are moving house in five weeks, so I am very busy. Please suggest a quick, simple, tasty dinner recipe for four people, including ingredients, cooking instructions, and preparation time.
+
+Result:  
+ChatGPT suggested chicken and cream pasta, with ingredients, cooking instructions, and an estimated cooking time of 25–30 minutes.
+
+What Made the Difference?  
+Mentioning the family size, children's ages, and limited time helped ChatGPT suggest a suitable family-friendly meal.
+
+---
+
+Message 3: Explaining Pensions
+
+Tool Used: ChatGPT
+
+Original Prompt:  
+"Explain pensions."
+
+Improved Prompt:  
+My 9-year-old child wants to know why their grandmother no longer works. Explain what pensions are and why people receive them after retirement. Use simple language, a friendly tone, and an easy example. Keep it short.
+
+Result:  
+ChatGPT explained that people receive a monthly pension after retirement, which helps them pay for everyday needs such as food and clothes.
+
+What Made the Difference?  
+Specifying the child's age helped ChatGPT use simple language and a relatable example.
+
